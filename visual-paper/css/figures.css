@@ -1,0 +1,59 @@
+/* Visual Paper — the interactive figures (js/figures.js). Their colours are those of the page:
+   grey ink for the geometry, blue for the constructed objects, orange for the vertex disks;
+   green and red only for admissible and inadmissible directions. */
+.ifig-blk {
+  --fg: var(--ink); --muted: var(--ink-3); --line: var(--rule);
+  --accent: var(--ref); --accent-soft: var(--ref-soft);
+  --warm: var(--hyp); --warm-soft: var(--hyp-soft);
+  --ok: #2f7d4f; --ok-soft: rgba(47, 125, 79, .17);
+  --bad: #b23b31; --bad-soft: rgba(178, 59, 49, .13);
+  --card: var(--paper); --cited: var(--paper-3);
+  margin: 1.4em 0 1.8em;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ifig-blk { --ok: #6cc996; --ok-soft: rgba(108, 201, 150, .2); --bad: #e88378; --bad-soft: rgba(232, 131, 120, .16); }
+}
+:root[data-theme="dark"] .ifig-blk { --ok: #6cc996; --ok-soft: rgba(108, 201, 150, .2); --bad: #e88378; --bad-soft: rgba(232, 131, 120, .16); }
+html[data-depth="statements"] .ifig-blk { display: none; }
+
+.ifig { margin: 0; padding: .9em 1em 1em; background: var(--paper-2); border: 1px solid var(--rule); border-radius: 6px; }
+.ifig-k { margin: 0; font-family: var(--ui); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.ifig-t { margin: .15em 0 .6em; font-style: italic; }
+.ifig svg { display: block; width: 100%; height: auto; }
+.ifig figcaption { margin-top: .7em; font-size: .86em; line-height: 1.5; color: var(--ink-2); }
+.ifig figcaption p { margin: 0; }
+.ifig-note { font-size: .92em; color: var(--ink-2); margin-top: .8em; }
+.ifig-note p { margin: 0 0 .5em; }
+.ifig-blk.wide .tx { grid-column: 1 / -1; }
+.ifig-blk.wide .mg { display: none; }
+
+.ifig-ctl { display: flex; flex-direction: column; gap: 10px; }
+.ifig-ctl label { display: block; color: var(--ink-2); }
+.ifig-ctl input[type=range] { display: block; width: 100%; margin-top: 4px; accent-color: var(--ref); }
+.ifig-ctl output { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+.ifig-out { margin-top: 10px; white-space: pre-line; font-family: var(--mono); font-size: 11.5px; line-height: 1.5; color: var(--ink); background: var(--paper-2); border: 1px solid var(--rule); border-radius: 5px; padding: 7px 9px; min-height: 4.6em; }
+
+.ifig-info { margin: .8em 0 0; padding: .6em .8em; font-family: var(--ui); font-size: 13px; border-top: 1px solid var(--rule); }
+.ifig-info h3 { font-family: var(--serif); font-size: 1.05em; margin: 0 0 .3em; }
+.ifig-info p { margin: 0 0 .4em; }
+.ifig-info .small { color: var(--ink-3); }
+.ifig-info .lean code { font-family: var(--mono); font-size: 11.5px; color: var(--lean); word-break: break-word; }
+
+/* SVG vocabulary */
+.ifig svg text { fill: var(--fg); font: 14px var(--serif); }
+.ifig .ink { stroke: var(--fg); fill: none; }
+.ifig .muted-ink { stroke: var(--muted); fill: none; }
+.ifig .okfill { fill: var(--ok-soft); stroke: none; }
+.ifig .badfill { fill: var(--bad-soft); stroke: none; }
+.ifig .bandfill { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1; }
+.ifig .diskfill { fill: var(--warm-soft); stroke: var(--warm); stroke-width: 1; }
+.ifig .node rect { fill: var(--paper); stroke: var(--accent); stroke-width: 1.4; rx: 7; }
+.ifig .node.cited rect { fill: var(--cited); stroke: var(--muted); stroke-dasharray: 4 3; }
+.ifig .node.main rect { fill: var(--accent-soft); stroke-width: 2.2; }
+.ifig .node text { fill: var(--fg); font: 13px var(--serif); text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.ifig .node { cursor: pointer; }
+.ifig .node:hover rect, .ifig .node.sel rect, .ifig .node:focus-visible rect { stroke-width: 3; }
+.ifig .node:focus { outline: none; }
+.ifig .edge { stroke: var(--muted); stroke-width: 1.2; fill: none; opacity: .75; }
+.ifig .edge.hl { stroke: var(--accent); stroke-width: 2.2; opacity: 1; }
+@media (max-width: 860px) { .ifig { padding: .7em .6em .8em; } }

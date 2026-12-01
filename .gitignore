@@ -1,0 +1,11 @@
+lean/.lake/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+paper/*.toc
+.DS_Store
+visual-paper/build/tmp/
+visual-paper/build/__pycache__/

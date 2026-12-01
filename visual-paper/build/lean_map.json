@@ -1,0 +1,1341 @@
+{
+ "Remark-Locality": [
+  "comment",
+  [],
+  "A comment on where the locality property is used."
+ ],
+ "Lemma-KM-density-condition": [
+  "proved",
+  [
+   {
+    "name": "km_density",
+    "file": "StochHomog/DensityKM.lean",
+    "line": 43
+   }
+  ],
+  ""
+ ],
+ "remark-2.3": [
+  "comment",
+  [],
+  "A comment: Lemma 2.2 is not used in the sequel."
+ ],
+ "Def-LpO-O-eps-cvg": [
+  "def",
+  [
+   {
+    "name": "LpConv",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 27
+   }
+  ],
+  ""
+ ],
+ "Lemma-Uniqueness-LpO-O-eps-cvg": [
+  "proved",
+  [
+   {
+    "name": "LpConv.unique",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 39
+   }
+  ],
+  ""
+ ],
+ "Def-strong-connectedness": [
+  "def",
+  [
+   {
+    "name": "IsStronglyConnected",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 177
+   }
+  ],
+  ""
+ ],
+ "Th-Compactness-wrt-LpO-Oeps-cvg": [
+  "proved",
+  [
+   {
+    "name": "compactness",
+    "file": "StochHomog/Compactness.lean",
+    "line": 45
+   }
+  ],
+  "Formulation: stated for a sequence ε_n → 0 and an extraction, the meaning of “up to a subsequence”."
+ ],
+ "Lemma-Poincare-Perforated": [
+  "proved",
+  [
+   {
+    "name": "poincare_perforated'",
+    "file": "StochHomog/PoincareOne.lean",
+    "line": 328
+   }
+  ],
+  ""
+ ],
+ "Def-Gamma-LpO-Oeps-cvg": [
+  "def",
+  [
+   {
+    "name": "GammaLiminfOe",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 188
+   },
+   {
+    "name": "GammaLimsupOe",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 193
+   },
+   {
+    "name": "GammaConvergesOe",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 198
+   }
+  ],
+  ""
+ ],
+ "remark-2.10": [
+  "proved",
+  [
+   {
+    "name": "GammaLiminfOe_le_liminf",
+    "file": "StochHomog/RemarksExtra.lean",
+    "line": 29
+   },
+   {
+    "name": "GammaLimsupOe_le_liminf",
+    "file": "StochHomog/GammaLsc.lean",
+    "line": 19
+   },
+   {
+    "name": "gammaLimit_lsc",
+    "file": "StochHomog/Prop316ii.lean",
+    "line": 43
+   }
+  ],
+  ""
+ ],
+ "Prop-Gamma-Cvg-Cvg-infimum": [
+  "proved",
+  [
+   {
+    "name": "tendsto_meanOn",
+    "file": "StochHomog/Minimization.lean",
+    "line": 158
+   },
+   {
+    "name": "tendsto_lin",
+    "file": "StochHomog/Minimization.lean",
+    "line": 110
+   },
+   {
+    "name": "coercive_estimate",
+    "file": "StochHomog/MinimizationAux.lean",
+    "line": 124
+   },
+   {
+    "name": "energy_lower",
+    "file": "StochHomog/Prop211.lean",
+    "line": 79
+   },
+   {
+    "name": "exists_subseq_of_energy_le",
+    "file": "StochHomog/Prop211.lean",
+    "line": 156
+   },
+   {
+    "name": "identify_limit",
+    "file": "StochHomog/Prop211.lean",
+    "line": 213
+   },
+   {
+    "name": "tendsto_thetaE",
+    "file": "StochHomog/Prop211.lean",
+    "line": 333
+   },
+   {
+    "name": "prop211_complete",
+    "file": "StochHomog/Prop211Full.lean",
+    "line": 76
+   },
+   {
+    "name": "theta_lt_top",
+    "file": "StochHomog/Prop211Full.lean",
+    "line": 47
+   },
+   {
+    "name": "Ilim_addConst_le",
+    "file": "StochHomog/Prop211Full.lean",
+    "line": 24
+   },
+   {
+    "name": "citedPoincareWirtinger",
+    "file": "StochHomog/PoincareCell.lean",
+    "line": 828
+   }
+  ],
+  "More general: the values lie in [−∞, +∞] and hypothesis (A4) is not needed for θ_ε → θ."
+ ],
+ "remark-2.12": [
+  "comment",
+  [],
+  "A comment on the effect of the perforations on the limit problem."
+ ],
+ "ProPerTy-oF-Gamma-CVg": [
+  "proved",
+  [
+   {
+    "name": "GammaLiminfOe_relaxed",
+    "file": "StochHomog/Relaxation.lean",
+    "line": 68
+   },
+   {
+    "name": "GammaLimsupOe_relaxed",
+    "file": "StochHomog/Relaxation.lean",
+    "line": 82
+   },
+   {
+    "name": "gammaConvergesOe_relaxed_iff",
+    "file": "StochHomog/Relaxation.lean",
+    "line": 95
+   }
+  ],
+  ""
+ ],
+ "MainResult-Prop1": [
+  "proved",
+  [
+   {
+    "name": "lowerBound_seq",
+    "file": "StochHomog/Prop31.lean",
+    "line": 372
+   },
+   {
+    "name": "slicing",
+    "file": "StochHomog/Slicing.lean",
+    "line": 299
+   },
+   {
+    "name": "pointwise_bound",
+    "file": "StochHomog/Prop31.lean",
+    "line": 169
+   },
+   {
+    "name": "gammaLiminf_ge",
+    "file": "StochHomog/Prop31.lean",
+    "line": 509
+   }
+  ],
+  "The proof uses the cut-off functions of the library and the closed-cube upper bound (4.14)."
+ ],
+ "MainResult-Prop2": [
+  "proved",
+  [
+   {
+    "name": "mloc",
+    "file": "StochHomog/LocalDirichlet.lean",
+    "line": 29
+   },
+   {
+    "name": "mbar",
+    "file": "StochHomog/LocalDirichlet.lean",
+    "line": 35
+   },
+   {
+    "name": "step2_family",
+    "file": "StochHomog/Prop32.lean",
+    "line": 62
+   },
+   {
+    "name": "gammaLimsup_le_vitaliEnv",
+    "file": "StochHomog/Prop32.lean",
+    "line": 320
+   },
+   {
+    "name": "mbar_subadd",
+    "file": "StochHomog/LocalDirichlet.lean",
+    "line": 145
+   },
+   {
+    "name": "mbar_le_growth",
+    "file": "StochHomog/LocalDirichlet.lean",
+    "line": 154
+   },
+   {
+    "name": "prop32_step3_eq",
+    "file": "StochHomog/VitaliA9.lean",
+    "line": 43
+   },
+   {
+    "name": "mloc_le_cutoff",
+    "file": "StochHomog/Prop32Cutoff.lean",
+    "line": 39
+   },
+   {
+    "name": "limsup_mbar_ratio_le",
+    "file": "StochHomog/Prop32Cutoff.lean",
+    "line": 156
+   },
+   {
+    "name": "gammaLimsup_le",
+    "file": "StochHomog/Prop32.lean",
+    "line": 414
+   }
+  ],
+  "The competitors are glued on a finite truncation of the Vitali family; only the upper inequality of Theorem A.9 is used."
+ ],
+ "Main-Gamma-CVG-Theorem": [
+  "proved",
+  [
+   {
+    "name": "gammaConverges_of_measurable",
+    "file": "StochHomog/Theorem33.lean",
+    "line": 60
+   },
+   {
+    "name": "gammaConverges",
+    "file": "StochHomog/Theorem33.lean",
+    "line": 23
+   },
+   {
+    "name": "gammaLiminf_eq_gammaLimsup",
+    "file": "StochHomog/Theorem33.lean",
+    "line": 42
+   }
+  ],
+  ""
+ ],
+ "Remark-Measurability-Th33": [
+  "proved",
+  [
+   {
+    "name": "MeasurableEnough",
+    "file": "StochHomog/Prop31.lean",
+    "line": 339
+   },
+   {
+    "name": "gammaConverges",
+    "file": "StochHomog/Theorem33.lean",
+    "line": 23
+   },
+   {
+    "name": "measurableEnough_of_measurable",
+    "file": "StochHomog/Prop31.lean",
+    "line": 342
+   }
+  ],
+  ""
+ ],
+ "Def-Class-Lambda": [
+  "def",
+  [
+   {
+    "name": "Zenv",
+    "file": "StochHomog/Quasiconvex.lean",
+    "line": 34
+   },
+   {
+    "name": "InClassLambda",
+    "file": "StochHomog/Quasiconvex.lean",
+    "line": 40
+   },
+   {
+    "name": "LambdaContinuity",
+    "file": "StochHomog/Quasiconvex.lean",
+    "line": 48
+   }
+  ],
+  ""
+ ],
+ "Continuity-a.e.-implies-(P)": [
+  "proved",
+  [
+   {
+    "name": "remark36_i",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 46
+   },
+   {
+    "name": "remark36_ii",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 55
+   },
+   {
+    "name": "ae_continuousAt_of_inClassLambda",
+    "file": "StochHomog/RelaxLower.lean",
+    "line": 76
+   }
+  ],
+  "(ii) is formalized in its corrected form: if L^N of the closure of 𝒩 is 0 then λ ∈ Λ."
+ ],
+ "Remark-Continuity-a.e.-implies-(P)-Weps": [
+  "proved",
+  [
+   {
+    "name": "remark37",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 247
+   },
+   {
+    "name": "remark37_all",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 231
+   },
+   {
+    "name": "remark37_i",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 139
+   },
+   {
+    "name": "remark37_ii",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 207
+   },
+   {
+    "name": "remark37_ii_at",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 212
+   },
+   {
+    "name": "remark37_iii",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 218
+   },
+   {
+    "name": "remark37_iv",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 224
+   },
+   {
+    "name": "remark318",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 262
+   }
+  ],
+  ""
+ ],
+ "Second-Main-Gamma-CVG-Theorem": [
+  "proved",
+  [
+   {
+    "name": "secondGammaConverges",
+    "file": "StochHomog/SecondTheorem.lean",
+    "line": 52
+   },
+   {
+    "name": "secondGammaConverges_complete",
+    "file": "StochHomog/Final.lean",
+    "line": 52
+   }
+  ],
+  ""
+ ],
+ "Remark-on-H0": [
+  "proved",
+  [
+   {
+    "name": "HypH0",
+    "file": "StochHomog/HypH0.lean",
+    "line": 32
+   },
+   {
+    "name": "remark39",
+    "file": "StochHomog/HypH0.lean",
+    "line": 130
+   },
+   {
+    "name": "volume_frontier_null_of_lipschitz",
+    "file": "StochHomog/LipschitzNull.lean",
+    "line": 52
+   },
+   {
+    "name": "remark39_b",
+    "file": "StochHomog/RemarksExtra.lean",
+    "line": 172
+   }
+  ],
+  ""
+ ],
+ "remark-3.10": [
+  "proved",
+  [
+   {
+    "name": "isOpen_E",
+    "file": "StochHomog/RemarksExtra.lean",
+    "line": 247
+   },
+   {
+    "name": "isOpen_Oeps",
+    "file": "StochHomog/OepsOpen.lean",
+    "line": 71
+   }
+  ],
+  ""
+ ],
+ "Lemma-Oeps-Properties": [
+  "proved",
+  [
+   {
+    "name": "tendsto_volume_Blayer",
+    "file": "StochHomog/RandomPerforation.lean",
+    "line": 273
+   },
+   {
+    "name": "inter_scaledE_subset_Oeps",
+    "file": "StochHomog/RandomPerforation.lean",
+    "line": 201
+   },
+   {
+    "name": "Oeps_diff_scaledE_subset",
+    "file": "StochHomog/RandomPerforation.lean",
+    "line": 211
+   },
+   {
+    "name": "Oeps_inter_eq",
+    "file": "StochHomog/RandomPerforation.lean",
+    "line": 233
+   }
+  ],
+  "More general: in (d) the hypothesis dist(U, ∂O) > √N ε is used point by point."
+ ],
+ "Lemma-Random-Grid-Stationarity": [
+  "proved",
+  [
+   {
+    "name": "E_stationary",
+    "file": "StochHomog/RandomPerforation.lean",
+    "line": 66
+   }
+  ],
+  ""
+ ],
+ "Extension-Theorem": [
+  "proved",
+  [
+   {
+    "name": "citedCellExtension_of_poincareWirtinger",
+    "file": "StochHomog/Extension.lean",
+    "line": 560
+   },
+   {
+    "name": "poincareWirtinger_cell",
+    "file": "StochHomog/PoincareCell.lean",
+    "line": 760
+   }
+  ],
+  "Proved by reflection across Lipschitz graphs and a Poincaré–Wirtinger inequality in the cell; the operator need not be linear."
+ ],
+ "Lemma-Cell-Extension": [
+  "proved",
+  [
+   {
+    "name": "exists_cell_extension",
+    "file": "StochHomog/CellOperator.lean",
+    "line": 123
+   },
+   {
+    "name": "cell_geometry",
+    "file": "StochHomog/CellOperator.lean",
+    "line": 42
+   },
+   {
+    "name": "IsExtension.rescale",
+    "file": "StochHomog/CellRescale.lean",
+    "line": 43
+   },
+   {
+    "name": "W1p.compAffine",
+    "file": "StochHomog/CellExtension.lean",
+    "line": 87
+   },
+   {
+    "name": "exists_glued_extension",
+    "file": "StochHomog/CellGlueExt.lean",
+    "line": 38
+   },
+   {
+    "name": "hasWeakGrad_glue",
+    "file": "StochHomog/CellGluing.lean",
+    "line": 85
+   },
+   {
+    "name": "eLpNorm_sum_indicator_le",
+    "file": "StochHomog/CellAssembly.lean",
+    "line": 48
+   },
+   {
+    "name": "lemma313_explicit",
+    "file": "StochHomog/Lemma313.lean",
+    "line": 128
+   },
+   {
+    "name": "HasLocalExtensionWith",
+    "file": "StochHomog/StrongConnectedness.lean",
+    "line": 165
+   },
+   {
+    "name": "lemma313",
+    "file": "StochHomog/Lemma313.lean",
+    "line": 288
+   }
+  ],
+  "Gluing by plateau functions equal to 1 near the holes; the operator need not be linear."
+ ],
+ "Lemma-Random-Grid": [
+  "proved",
+  [
+   {
+    "name": "lemma314_C1_of_H0",
+    "file": "StochHomog/HypH0.lean",
+    "line": 145
+   },
+   {
+    "name": "isSubadditiveProcess_SE",
+    "file": "StochHomog/Lemma314.lean",
+    "line": 58
+   },
+   {
+    "name": "condExp_SE_cubeK",
+    "file": "StochHomog/Lemma314.lean",
+    "line": 225
+   },
+   {
+    "name": "hasDensity_of_cubes",
+    "file": "StochHomog/DensityCubes.lean",
+    "line": 126
+   },
+   {
+    "name": "lemma314",
+    "file": "StochHomog/Lemma313.lean",
+    "line": 304
+   }
+  ],
+  ""
+ ],
+ "MainHomogenizatioN-TheoreM1": [
+  "proved",
+  [
+   {
+    "name": "Sxi",
+    "file": "StochHomog/HomogProcess.lean",
+    "line": 26
+   },
+   {
+    "name": "isSubadditiveProcess_Sxi",
+    "file": "StochHomog/HomogProcess.lean",
+    "line": 127
+   },
+   {
+    "name": "aemeasurable_Sxi",
+    "file": "StochHomog/SxiMeasurable.lean",
+    "line": 251
+   },
+   {
+    "name": "Sxi_aemeasurable_of_randomIntegrand",
+    "file": "StochHomog/SxiMeasurable.lean",
+    "line": 315
+   },
+   {
+    "name": "Hrho_eq_Sxi",
+    "file": "StochHomog/HomogScaling.lean",
+    "line": 61
+   },
+   {
+    "name": "eventually_Oeps_inter_cube",
+    "file": "StochHomog/HomogLimit.lean",
+    "line": 79
+   },
+   {
+    "name": "Sxi_le_lipMod",
+    "file": "StochHomog/HomogLipschitz.lean",
+    "line": 108
+   },
+   {
+    "name": "abs_SxiR_sub_le",
+    "file": "StochHomog/HomogLipschitz.lean",
+    "line": 158
+   },
+   {
+    "name": "tendsto_of_approx",
+    "file": "StochHomog/HomogLimit.lean",
+    "line": 50
+   },
+   {
+    "name": "HLim_eq_of_tendsto",
+    "file": "StochHomog/HomogTheorem.lean",
+    "line": 45
+   },
+   {
+    "name": "homog_limit",
+    "file": "StochHomog/HomogTheorem.lean",
+    "line": 107
+   },
+   {
+    "name": "stochasticHomogenization",
+    "file": "StochHomog/HomogTheorem.lean",
+    "line": 172
+   },
+   {
+    "name": "Whom",
+    "file": "StochHomog/HomogTheorem.lean",
+    "line": 33
+   },
+   {
+    "name": "stochasticHomogenization_of_randomIntegrand_complete",
+    "file": "StochHomog/Final.lean",
+    "line": 142
+   },
+   {
+    "name": "homog_limit_continuous",
+    "file": "StochHomog/WhomContinuous.lean",
+    "line": 35
+   },
+   {
+    "name": "Whom_continuous_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 30
+   },
+   {
+    "name": "homog_limit_ergodic",
+    "file": "StochHomog/WhomContinuous.lean",
+    "line": 89
+   },
+   {
+    "name": "WhomErg",
+    "file": "StochHomog/WhomContinuous.lean",
+    "line": 83
+   },
+   {
+    "name": "Whom_ae_eq_of_ergodic",
+    "file": "StochHomog/HomogTheorem.lean",
+    "line": 233
+   },
+   {
+    "name": "condExp_ae_eq_integral_of_ergodic",
+    "file": "StochHomog/HomogTheorem.lean",
+    "line": 212
+   },
+   {
+    "name": "Whom_ergodic_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 49
+   }
+  ],
+  "Formulation: Lean states the Γ-limit with the density W_lim(ω, x, ξ), independent of x and continuous in ξ for a.e. ω, equal for every ξ and a.e. ω to the formula of the paper; the continuous version W_hom of the paper agrees with it up to a null set of ω. Ergodic case: for a.e. ω and every ξ, as in the paper."
+ ],
+ "Prop-Properties-Whom": [
+  "proved",
+  [
+   {
+    "name": "prop316_bounds",
+    "file": "StochHomog/Prop316.lean",
+    "line": 22
+   },
+   {
+    "name": "prop317_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 136
+   },
+   {
+    "name": "HupperLim_le_growth",
+    "file": "StochHomog/SingularHomog.lean",
+    "line": 98
+   },
+   {
+    "name": "lower_bound_of_gammaConverges",
+    "file": "StochHomog/WhomLower.lean",
+    "line": 376
+   },
+   {
+    "name": "prop317_b_complete",
+    "file": "StochHomog/Prop317Full.lean",
+    "line": 66
+   },
+   {
+    "name": "isQuasiconvex_of_quasiconvex",
+    "file": "StochHomog/Prop317Full.lean",
+    "line": 39
+   },
+   {
+    "name": "prop316_quasiconvex",
+    "file": "StochHomog/Prop316ii.lean",
+    "line": 77
+   },
+   {
+    "name": "remark318_bounds",
+    "file": "StochHomog/Prop316.lean",
+    "line": 55
+   },
+   {
+    "name": "remark318_quasiconvex",
+    "file": "StochHomog/Prop316ii.lean",
+    "line": 142
+   },
+   {
+    "name": "remark320_b_complete",
+    "file": "StochHomog/Prop317Full.lean",
+    "line": 94
+   },
+   {
+    "name": "remark320_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 171
+   },
+   {
+    "name": "citedLscQuasiconvex",
+    "file": "StochHomog/CitedLscQc.lean",
+    "line": 137
+   }
+  ],
+  ""
+ ],
+ "remark-3.18": [
+  "proved",
+  [
+   {
+    "name": "remark318",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 262
+   }
+  ],
+  ""
+ ],
+ "Stochastic-Homog-Theorem": [
+  "proved",
+  [
+   {
+    "name": "InClassLambda.comp_smul",
+    "file": "StochHomog/LambdaScaling.lean",
+    "line": 27
+   },
+   {
+    "name": "Zenv_stationary",
+    "file": "StochHomog/SingularHomog.lean",
+    "line": 42
+   },
+   {
+    "name": "citedZLipschitz",
+    "file": "StochHomog/CitedZLipschitz.lean",
+    "line": 122
+   },
+   {
+    "name": "Zenv_hyps",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 69
+   },
+   {
+    "name": "stochasticHomogenizationSingular",
+    "file": "StochHomog/SingularHomog.lean",
+    "line": 48
+   },
+   {
+    "name": "stochasticHomogenizationSingular_of_randomIntegrand_complete",
+    "file": "StochHomog/Final.lean",
+    "line": 172
+   },
+   {
+    "name": "WhomSing_continuous_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 86
+   },
+   {
+    "name": "WhomSing_ergodic_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 105
+   },
+   {
+    "name": "remark318_bounds",
+    "file": "StochHomog/Prop316.lean",
+    "line": 55
+   },
+   {
+    "name": "remark318_quasiconvex",
+    "file": "StochHomog/Prop316ii.lean",
+    "line": 142
+   },
+   {
+    "name": "remark320_b_complete",
+    "file": "StochHomog/Prop317Full.lean",
+    "line": 94
+   },
+   {
+    "name": "remark320_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 171
+   }
+  ],
+  "Formulation: as for Theorem 3.16, with 𝒵W in place of W."
+ ],
+ "Remark-Properties-Whom-Sing": [
+  "proved",
+  [
+   {
+    "name": "remark318_bounds",
+    "file": "StochHomog/Prop316.lean",
+    "line": 55
+   },
+   {
+    "name": "remark318_quasiconvex",
+    "file": "StochHomog/Prop316ii.lean",
+    "line": 142
+   },
+   {
+    "name": "remark320_b_complete",
+    "file": "StochHomog/Prop317Full.lean",
+    "line": 94
+   },
+   {
+    "name": "remark320_complete",
+    "file": "StochHomog/FinalWhom.lean",
+    "line": 171
+   }
+  ],
+  ""
+ ],
+ "SpEcIal-ReMArk-spt-mu": [
+  "proved",
+  [
+   {
+    "name": "remark41",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 281
+   },
+   {
+    "name": "remark41_density",
+    "file": "StochHomog/LambdaRemarks.lean",
+    "line": 291
+   }
+  ],
+  "Formalized in its corrected form (Besicovitch differentiation)."
+ ],
+ "RemaRk-StEp3-UppERbOUn-BiS": [
+  "proved",
+  [
+   {
+    "name": "mloc_affine_div",
+    "file": "StochHomog/LocalDirichlet.lean",
+    "line": 178
+   }
+  ],
+  ""
+ ],
+ "Coro-Stochastic-Homog-Theorem": [
+  "proved",
+  [
+   {
+    "name": "detIntegrand_le_of_det",
+    "file": "StochHomog/Application.lean",
+    "line": 123
+   },
+   {
+    "name": "Zenv_detIntegrand_le_paper",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 177
+   },
+   {
+    "name": "Zenv_detIntegrand_le",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 147
+   },
+   {
+    "name": "lambdaContinuity_detIntegrand",
+    "file": "StochHomog/Application.lean",
+    "line": 144
+   },
+   {
+    "name": "InClassLambda.const_mul",
+    "file": "StochHomog/Application.lean",
+    "line": 101
+   },
+   {
+    "name": "detIntegrand_hyps_paper",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 245
+   },
+   {
+    "name": "detIntegrand_hyps",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 207
+   },
+   {
+    "name": "coro_5_1",
+    "file": "StochHomog/Final.lean",
+    "line": 251
+   },
+   {
+    "name": "coro_5_1_whom",
+    "file": "StochHomog/Coro51Full.lean",
+    "line": 26
+   },
+   {
+    "name": "coroStochasticHomogDet_complete",
+    "file": "StochHomog/Final.lean",
+    "line": 202
+   }
+  ],
+  "Formulation: the measurability of a and W̃, implicit in the paper (W must be a random integrand), is assumed."
+ ],
+ "Remark-Det-Constraint": [
+  "proved",
+  [
+   {
+    "name": "hInv_E4",
+    "file": "StochHomog/Application.lean",
+    "line": 200
+   },
+   {
+    "name": "detIntegrand_eq_top_iff",
+    "file": "StochHomog/Application.lean",
+    "line": 211
+   },
+   {
+    "name": "det_ne_zero_of_intEnergy_lt_top",
+    "file": "StochHomog/Application.lean",
+    "line": 223
+   },
+   {
+    "name": "coroDet_growth",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 336
+   }
+  ],
+  ""
+ ],
+ "FonsecaProperties": [
+  "proved",
+  [
+   {
+    "name": "prop_A1_a",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 187
+   },
+   {
+    "name": "ZU_domainIndependence",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 171
+   },
+   {
+    "name": "ZU_le_volume_mul",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 140
+   },
+   {
+    "name": "ZU_cube_le_inv_mul",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 154
+   },
+   {
+    "name": "exists_W1inf0_copy",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 40
+   },
+   {
+    "name": "prop_A1_b",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 209
+   },
+   {
+    "name": "citedFonsecaRankOne",
+    "file": "StochHomog/CitedFonseca.lean",
+    "line": 224
+   },
+   {
+    "name": "prop_A1_c",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 232
+   },
+   {
+    "name": "continuous_Zenv",
+    "file": "StochHomog/ZenvQc.lean",
+    "line": 93
+   },
+   {
+    "name": "prop_A1_d",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 245
+   },
+   {
+    "name": "ZU_le_lintegral_Aff0",
+    "file": "StochHomog/CitedFonseca.lean",
+    "line": 86
+   }
+  ],
+  "More general: (b) and (c) hold without any measurability of L, and (c) without any growth condition."
+ ],
+ "FonsecaPropertiesRemark": [
+  "proved",
+  [
+   {
+    "name": "remark_A2",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 259
+   },
+   {
+    "name": "remark_A2_ZaffZenv",
+    "file": "StochHomog/Envelopes/FonsecaA1.lean",
+    "line": 287
+   },
+   {
+    "name": "aff0_domainIndependence",
+    "file": "lib:Homogenization/DensityZaff.lean",
+    "line": 816
+   },
+   {
+    "name": "Zaff_rankOneConvexOn",
+    "file": "lib:Homogenization/RankOne.lean",
+    "line": 821
+   },
+   {
+    "name": "citedZaffLocLip",
+    "file": "lib:Homogenization/RankOne.lean",
+    "line": 885
+   },
+   {
+    "name": "Zaff_Zaff",
+    "file": "lib:Homogenization/DensityZaff.lean",
+    "line": 856
+   },
+   {
+    "name": "Zaff_ZU_eq",
+    "file": "StochHomog/CitedFonseca.lean",
+    "line": 215
+   }
+  ],
+  ""
+ ],
+ "DacorognaTheorem": [
+  "proved",
+  [
+   {
+    "name": "IsQuasiconvex",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 43
+   },
+   {
+    "name": "Qenv",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 49
+   },
+   {
+    "name": "Qenv_le",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 52
+   },
+   {
+    "name": "le_Qenv",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 54
+   },
+   {
+    "name": "isQuasiconvex_Qenv",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 57
+   },
+   {
+    "name": "isQuasiconvex_iff_Qenv_eq",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 64
+   },
+   {
+    "name": "theorem_A3",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 335
+   },
+   {
+    "name": "isQuasiconvex_of_aff",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 237
+   }
+  ],
+  "More general: no measurability or local boundedness of L."
+ ],
+ "DacorognaTheorem-bis": [
+  "proved",
+  [
+   {
+    "name": "theorem_A4",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 290
+   },
+   {
+    "name": "Zenv_mul_le_W1p0",
+    "file": "StochHomog/ZenvQc.lean",
+    "line": 230
+   }
+  ],
+  "More general: no measurability of L. The form used in the proof of Theorem 3.19 is `Zenv_mul_le_W1p0`."
+ ],
+ "remark-A.5": [
+  "proved",
+  [
+   {
+    "name": "remark_A5",
+    "file": "StochHomog/Envelopes/Dacorogna.lean",
+    "line": 309
+   }
+  ],
+  "More general: no measurability of L."
+ ],
+ "Appendix-Singular-relax-Theorem": [
+  "proved",
+  [
+   {
+    "name": "citedSingularRelaxation",
+    "file": "StochHomog/RelaxUpper.lean",
+    "line": 210
+   }
+  ],
+  "More general: D is an arbitrary bounded open set, with no regularity of its boundary."
+ ],
+ "Appendix-Remark-Equiv-Coercivity-ZL": [
+  "proved",
+  [
+   {
+    "name": "le_Zenv",
+    "file": "StochHomog/Quasiconvex.lean",
+    "line": 125
+   },
+   {
+    "name": "setIntegral_fderiv_eq_zero",
+    "file": "StochHomog/Quasiconvex.lean",
+    "line": 79
+   }
+  ],
+  ""
+ ],
+ "VitaliEnvelopeDef": [
+  "def",
+  [
+   {
+    "name": "Homogenization.vitaliEnv",
+    "file": "lib:Homogenization/Step4.lean",
+    "line": 55
+   },
+   {
+    "name": "theorem_A9",
+    "file": "StochHomog/VitaliA9.lean",
+    "line": 29
+   },
+   {
+    "name": "vitaliEnvelope_full",
+    "file": "lib:Homogenization/VitaliEquality.lean",
+    "line": 442
+   },
+   {
+    "name": "vitaliEnvelopeUpper",
+    "file": "lib:Homogenization/Vitali.lean",
+    "line": 579
+   }
+  ],
+  ""
+ ],
+ "Vitali-Envelope-Prop2": [
+  "proved",
+  [
+   {
+    "name": "Homogenization.vitaliEnv",
+    "file": "lib:Homogenization/Step4.lean",
+    "line": 55
+   },
+   {
+    "name": "theorem_A9",
+    "file": "StochHomog/VitaliA9.lean",
+    "line": 29
+   },
+   {
+    "name": "vitaliEnvelope_full",
+    "file": "lib:Homogenization/VitaliEquality.lean",
+    "line": 442
+   },
+   {
+    "name": "vitaliEnvelopeUpper",
+    "file": "lib:Homogenization/Vitali.lean",
+    "line": 579
+   }
+  ],
+  ""
+ ],
+ "Def-Subadditive-Process": [
+  "def",
+  [
+   {
+    "name": "IsSubadditiveProcess",
+    "file": "StochHomog/Ergodic.lean",
+    "line": 110
+   }
+  ],
+  ""
+ ],
+ "AK-Subadd-Theorem": [
+  "proved",
+  [
+   {
+    "name": "citedSubadditiveErgodic",
+    "file": "StochHomog/SubadditiveErgodic.lean",
+    "line": 1616
+   }
+  ],
+  "Proved in the formalization: Birkhoff’s pointwise ergodic theorem, its version on boxes of ℤ^N, the maximal inequality of Akcoglu and Krengel."
+ ],
+ "BenBelgacem-lemma": [
+  "proved",
+  [
+   {
+    "name": "citedBenBelgacem",
+    "file": "StochHomog/CitedBenBelgacem.lean",
+    "line": 145
+   }
+  ],
+  "Direct proof by laminations, different from Ben Belgacem’s; β depends only on N, p, γ and δ̃."
+ ],
+ "Lemma-Finiteness-ZL-det": [
+  "proved",
+  [
+   {
+    "name": "lemma_A13",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 134
+   },
+   {
+    "name": "Zaff_ne_top_of_det",
+    "file": "StochHomog/DetFinite.lean",
+    "line": 87
+   }
+  ],
+  "A stronger form is also proved: L < ∞ on {|det ζ| ≥ γ} suffices."
+ ],
+ "Lemma-Measurability-ZW": [
+  "proved",
+  [
+   {
+    "name": "prop_A14_measurability",
+    "file": "StochHomog/ZjMeasurable.lean",
+    "line": 115
+   }
+  ],
+  "Via Lusin’s theorem on analytic sets and a Polish parametrization of W^{1,∞}_0."
+ ],
+ "Remark-Measurability-ZW": [
+  "proved",
+  [
+   {
+    "name": "measurableEnough_Zenv_analytic",
+    "file": "StochHomog/ZenvMeasurableEnough.lean",
+    "line": 59
+   },
+   {
+    "name": "coro_A15b_measurability",
+    "file": "StochHomog/ZjMeasurable.lean",
+    "line": 134
+   },
+   {
+    "name": "aemeasurable_lintegral_indicator",
+    "file": "StochHomog/ZjMeasurable.lean",
+    "line": 37
+   }
+  ],
+  ""
+ ]
+}

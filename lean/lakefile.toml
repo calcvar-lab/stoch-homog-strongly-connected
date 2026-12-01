@@ -1,0 +1,23 @@
+name = "stochHomogConnect"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["StochHomog"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.33.0"
+
+[[require]]
+name = "homogenization"
+git = "https://github.com/calcvar-lab/homogenization-beyond-convex-growth"
+rev = "edaa82167e1a1fa5f16afe88b16b151bae2c8913"
+subDir = "lean"
+
+[[lean_lib]]
+name = "StochHomog"
